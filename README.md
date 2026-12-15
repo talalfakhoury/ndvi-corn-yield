@@ -9,13 +9,11 @@ We used satellite images (NDVI) to predict corn yields for counties in Iowa, Ill
 - `project_bayes_model.ipynb`: Bayesian linear regression
 - `lstm_model.ipynb`: LSTM
 - `mlp_model.ipynb`: MLP, plus the data pipeline and corn price analysis
-- `data/model_table.csv`: one row per county per year, with yield and monthly NDVI
-- `data/model_table_16day.csv`: same rows, with NDVI every 16 days plus weather
 
 ## How to run
 
 1. Open a notebook in Google Colab.
-2. Upload the files from `data/` (or put them in Google Drive under `crop_yield`).
+2. Put `model_table.csv` and `model_table_16day.csv` in Google Drive under `crop_yield`. The appendix of `mlp_model.ipynb` builds them from Earth Engine.
 3. Run all cells.
 
 ## Results
